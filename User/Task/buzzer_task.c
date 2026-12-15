@@ -11,11 +11,11 @@
 
 /*
  * ★ 蜂鸣器静音开关 ★
- *   1 = 静音（当前）
- *   0 = 恢复正常蜂鸣
+ *   1 = 静音
+ *   0 = 正常蜂鸣（当前）
  * 改完重新编译烧录即可，其它代码一行都不用动。
  */
-#define BUZZER_MUTE   1
+#define BUZZER_MUTE   0
 
 static SemaphoreHandle_t xBuzzerSemphr;
 
