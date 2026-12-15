@@ -93,3 +93,16 @@ User/
 4. 注入组（10 Hz）会打断规则组（示波器），高采样率下可能丢点
 5. 波形区颜色由闭源 `lcd.a` 固定，无法随主题变化
 6. 蜂鸣器开关在 `buzzer_task.c` 的 `BUZZER_MUTE`（当前 0 = 正常，改 1 静音）
+
+## 许可
+
+本仓库中**自己写的代码**（`User/`、`Core/Src/main.c` 等）采用 [MIT License](LICENSE)。
+
+第三方组件遵循各自的许可：
+
+| 目录 | 许可 |
+|---|---|
+| `Drivers/STM32F1xx_HAL_Driver` | STMicroelectronics BSD-3-Clause |
+| `Drivers/CMSIS` | ARM Apache-2.0 |
+| `FreeRTOS/` | MIT |
+| `Drivers/lcd.a` | 课程提供的闭源库，不在本 MIT 许可范围内 |
